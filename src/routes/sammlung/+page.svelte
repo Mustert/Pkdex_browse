@@ -84,8 +84,11 @@
 
   const chanceProzent = (chance: number) => Math.round(chance * 100);
   const einsKomma = (n: number) => n.toFixed(1).replace('.', ',');
-  const mindestensTooltip = (p: number[]) =>
-    [1, 2, 3, 4, 5]
+  /** Stufen „≥ m neue Karten“: höchstens 5, nie mehr als Karten im Booster. */
+  const stufen = (kartenProBooster: number) =>
+    [1, 2, 3, 4, 5].filter((m) => m <= kartenProBooster);
+  const mindestensTooltip = (p: number[], kartenProBooster: number) =>
+    stufen(kartenProBooster)
       .map((m) => `≥ ${m} neue Karten: ${chanceProzent(p[m] ?? 0)} %`)
       .join('\n');
 
@@ -177,7 +180,7 @@
   <p class="muted small">
     Pro Edition: wie viele noch fehlende Pokémon du dort in welcher Seltenheit ziehen kannst, plus
     wie viele neue Karten ein Booster im Schnitt bringt (Ø). Mauszeiger über den Ø-Wert zeigt die
-    Chancen auf ≥ 1 bis ≥ 5 neue Karten.
+    Chancen auf ≥ 1 bis ≥ 5 neue Karten. Galerie-Karten zählen beim Booster ihrer Hauptedition mit.
   </p>
   <p class="muted small legende">
     <span class="ampel gruen"></span> über die Hälfte der häufigen Pokémon fehlt noch ·
@@ -215,13 +218,19 @@
           {e.kartenBesessen}/{e.kartenGesamt} Karten ·
           {e.fehlendeSpeziesZiehbarGesamt} fehlende Pokémon ziehbar
         </span>
-        <span
-          class="chance-chip"
-          class:leer={e.neueKartenErwartung === 0}
-          title={mindestensTooltip(e.neueKartenPMindestens)}
-        >
-          Ø&nbsp;{einsKomma(e.neueKartenErwartung)}&nbsp;neu
-        </span>
+        {#if e.inBoosternVon}
+          <span class="chance-chip leer" title="Kein eigener Booster">
+            in {e.inBoosternVon}-Boostern
+          </span>
+        {:else}
+          <span
+            class="chance-chip"
+            class:leer={e.neueKartenErwartung === 0}
+            title={mindestensTooltip(e.neueKartenPMindestens, e.kartenProBooster)}
+          >
+            Ø&nbsp;{einsKomma(e.neueKartenErwartung)}&nbsp;neu
+          </span>
+        {/if}
       </summary>
       <p class="empfehlung">{e.empfehlung}</p>
       <div class="scroll">
@@ -252,10 +261,19 @@
         </table>
       </div>
       <p class="chance-zeile">
-        <span class="schnitt">Ø {einsKomma(e.neueKartenErwartung)} neue Karten pro Booster</span>
-        {#each [1, 2, 3, 4, 5] as m (m)}
-          <span class="staffel">≥{m}&nbsp;{chanceProzent(e.neueKartenPMindestens[m] ?? 0)}%</span>
-        {/each}
+        {#if e.inBoosternVon}
+          <span class="muted">
+            Kein eigener Booster: Diese Karten stecken in den {e.inBoosternVon}-Boostern und sind
+            dort eingerechnet.
+          </span>
+        {:else}
+          <span class="schnitt">
+            Ø {einsKomma(e.neueKartenErwartung)} neue Karten pro Booster ({e.kartenProBooster} Karten)
+          </span>
+          {#each stufen(e.kartenProBooster) as m (m)}
+            <span class="staffel">≥{m}&nbsp;{chanceProzent(e.neueKartenPMindestens[m] ?? 0)}%</span>
+          {/each}
+        {/if}
         {#if e.cuSpeziesGesamt > 0}
           <span class="muted">
             · häufig/nicht so häufig: {e.cuSpeziesFehlend}/{e.cuSpeziesGesamt} Pokémon offen

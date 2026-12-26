@@ -1,4 +1,11 @@
-import { boosterModell, type BoosterModell } from '$lib/booster/modell';
+import {
+  boosterModell,
+  GALERIE,
+  hauptEdition,
+  kartenProBooster,
+  type BoosterModell,
+  type BoosterSlot
+} from '$lib/booster/modell';
 import type { Card, Edition, PokedexEntry, Rarity } from '$lib/data/types';
 
 /**
@@ -70,6 +77,10 @@ export interface EditionAnalyse {
   cuSpeziesGesamt: number;
   /** Davon noch nicht in der Sammlung. */
   cuSpeziesFehlend: number;
+  /** Karten in einem Booster dieser Edition; 0, wenn es keinen eigenen gibt. */
+  kartenProBooster: number;
+  /** Kürzel der Hauptedition, in deren Boostern dieses Unterset steckt, sonst null. */
+  inBoosternVon: string | null;
   /** P(mindestens ein noch fehlendes Pokémon in einem Booster dieser Edition), 0–1. */
   neuesPokemonChance: number;
   /** Erwartete Anzahl noch fehlender Pokémon-Karten pro Booster dieser Edition. */
@@ -200,55 +211,73 @@ export interface BoosterNeueKarten {
   pMindestens: number[];
 }
 
+interface Pool {
+  gesamt: number;
+  neu: number;
+}
+
 /**
  * Verteilung der Anzahl „neuer“ Karten (zeigen ein noch nicht gesammeltes
  * Pokémon) in einem Booster dieser Edition.
  *
- * Je Booster-Strom eine kleine Zähl-Verteilung: feste Slots ziehen ohne
- * Zurücklegen (hypergeometrisch), Hit-Slots sind Bernoulli(Rate · Anteil neu).
- * Innerhalb einer Seltenheit gilt Gleichverteilung; die Ströme gelten als
- * unabhängig und ihre Verteilungen werden gefaltet.
+ * Mehrfach-Slots ziehen ohne Zurücklegen (hypergeometrisch), Einzel-Slots
+ * mischen ihre sich ausschließenden Pools zu einer Trefferchance. Innerhalb
+ * einer Seltenheit gilt Gleichverteilung; die Slots gelten als unabhängig und
+ * ihre Verteilungen werden gefaltet.
  */
 function boosterNeueKarten(
   setKarten: readonly Card[],
+  galerieKarten: readonly Card[],
   rangMap: Map<string, Rarity>,
   besessen: ReadonlySet<number>,
   modell: BoosterModell
 ): BoosterNeueKarten {
-  const pool = new Map<string, { gesamt: number; neu: number }>();
+  const pools = new Map<string, Pool>();
+  const zaehle = (schluessel: string, k: Card) => {
+    let e = pools.get(schluessel);
+    if (!e) pools.set(schluessel, (e = { gesamt: 0, neu: 0 }));
+    e.gesamt += 1;
+    if (speziesEinerKarte(k).some((d) => !besessen.has(d))) e.neu += 1;
+  };
   for (const k of setKarten) {
     if (!k.seltenheitDe) continue;
     const rarity = rangMap.get(k.seltenheitDe);
     if (!rarity || rarity.rang <= 0) continue;
-    let e = pool.get(k.seltenheitDe);
-    if (!e) pool.set(k.seltenheitDe, (e = { gesamt: 0, neu: 0 }));
-    e.gesamt += 1;
-    if (speziesEinerKarte(k).some((d) => !besessen.has(d))) e.neu += 1;
+    zaehle(k.seltenheitDe, k);
   }
+  for (const k of galerieKarten) zaehle(GALERIE, k);
 
   let dist = [1];
-  for (const slot of modell.slots) {
-    let gesamt = 0;
-    let neu = 0;
-    for (const r of slot.raritaeten) {
-      const e = pool.get(r);
-      if (!e) continue;
-      gesamt += e.gesamt;
-      neu += e.neu;
-    }
-    if (gesamt === 0 || neu === 0) continue;
-
-    const q = slot.proBooster * (neu / gesamt);
-    const slotDist =
-      Number.isInteger(slot.proBooster) && slot.proBooster >= 1
-        ? hypergeomVerteilung(gesamt, neu, Math.min(slot.proBooster, gesamt))
-        : [1 - q, q];
-    dist = falte(dist, slotDist);
-  }
+  for (const slot of modell.slots) dist = falte(dist, slotVerteilung(slot, pools));
 
   const erwartung = dist.reduce((summe, p, i) => summe + p * i, 0);
   const pMindestens = dist.map((_, m) => dist.slice(m).reduce((summe, p) => summe + p, 0));
   return { erwartung, pMindestens };
+}
+
+/** Verteilung der Anzahl neuer Karten in einem einzelnen Slot. */
+function slotVerteilung(slot: BoosterSlot, pools: ReadonlyMap<string, Pool>): number[] {
+  const basis: Pool = { gesamt: 0, neu: 0 };
+  for (const r of slot.basis) {
+    basis.gesamt += pools.get(r)?.gesamt ?? 0;
+    basis.neu += pools.get(r)?.neu ?? 0;
+  }
+
+  if (slot.anzahl > 1) {
+    if (basis.neu === 0) return [1];
+    return hypergeomVerteilung(basis.gesamt, basis.neu, Math.min(slot.anzahl, basis.gesamt));
+  }
+
+  let basisChance = 1 - (slot.nichtErfasst ?? 0);
+  let neu = 0;
+  for (const t of slot.treffer ?? []) {
+    const pool = pools.get(t.pool);
+    if (!pool) continue;
+    basisChance -= t.chance;
+    neu += t.chance * (pool.neu / pool.gesamt);
+  }
+  if (basis.gesamt > 0) neu += basisChance * (basis.neu / basis.gesamt);
+  return neu === 0 ? [1] : [1 - neu, neu];
 }
 
 /** Verteilung der Trefferzahl bei `k` Ziehungen ohne Zurücklegen (hypergeometrisch). */
@@ -364,12 +393,12 @@ export function editionsAnalyse(
       const cuSpeziesGesamt = cuSpezies.size;
       const cuSpeziesFehlend = cuSpeziesFehlendSet.size;
       const { ampel, empfehlung } = ampelUndText(proSeltenheit, cuSpeziesGesamt, cuSpeziesFehlend);
-      const neueKarten = boosterNeueKarten(
-        setKarten,
-        rangMap,
-        besessen,
-        boosterModell(edition.serie)
+      const inBoosternVon = hauptEdition(edition.kuerzel);
+      const modell: BoosterModell = inBoosternVon ? { slots: [] } : boosterModell(edition);
+      const galerieKarten = [...nachEdition].flatMap(([kuerzel, liste]) =>
+        hauptEdition(kuerzel) === edition.kuerzel ? liste : []
       );
+      const neueKarten = boosterNeueKarten(setKarten, galerieKarten, rangMap, besessen, modell);
 
       return {
         edition,
@@ -383,6 +412,8 @@ export function editionsAnalyse(
         ),
         cuSpeziesGesamt,
         cuSpeziesFehlend,
+        kartenProBooster: kartenProBooster(modell),
+        inBoosternVon,
         neuesPokemonChance: neueKarten.pMindestens[1] ?? 0,
         neueKartenErwartung: neueKarten.erwartung,
         neueKartenPMindestens: neueKarten.pMindestens,

@@ -134,6 +134,7 @@ src/lib/
   data/                    JSON laden und cachen, plus die TypeScript-Typen
   pokedex/                 Filter und Formatierung für den Pokédex (Vitest-testbar)
   cards/                   Karten filtern, sortieren, zur Pokémon×Seltenheit-Tabelle verrechnen
+  booster/modell.ts        Booster-Aufbau je Serie, mit Ausnahmen je Edition (z. B. 5er-Booster)
   collection/analyse.ts    Sammlungs-Auswertung und Booster-Empfehlung (Vitest-testbar)
   components/              geteilte, präsentationale Komponenten
   state/                   Filter-State (in der URL) und die Sammlung (im localStorage)
