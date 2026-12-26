@@ -71,7 +71,7 @@ in allen Ansichten sichtbar.
 Optionen:
 
 ```bash
-npm run cards -- --edition=POR   # nur eine Edition neu bauen (schneller Test)
+npm run cards -- --edition=POR   # nur eine Edition aktualisieren, alle anderen bleiben
 npm run cards -- --fresh         # TCGdex-Cache unter scripts/.cache/ ignorieren
 ```
 

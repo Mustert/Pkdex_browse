@@ -1,7 +1,7 @@
 {
   "_meta": {
     "quelle": "TCGdex (api.tcgdex.net), deutschsprachiger Client",
-    "erzeugt": "2026-11-21T18:09:08.219Z"
+    "erzeugt": "2026-12-26T12:22:49.300Z"
   },
   "karten": [
     {
@@ -23038,7 +23038,9 @@
       "nummer": "001",
       "name": "Skaraborn",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        214
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/001/high.png"
     },
     {
@@ -23047,7 +23049,9 @@
       "nummer": "002",
       "name": "Gehweiher",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        283
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/002/high.png"
     },
     {
@@ -23056,7 +23060,9 @@
       "nummer": "003",
       "name": "Maskeregen",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        284
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/003/high.png"
     },
     {
@@ -23065,7 +23071,9 @@
       "nummer": "004",
       "name": "Tuska",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        331
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/004/high.png"
     },
     {
@@ -23074,7 +23082,9 @@
       "nummer": "005",
       "name": "Noktuska",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        332
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/005/high.png"
     },
     {
@@ -23083,7 +23093,9 @@
       "nummer": "006",
       "name": "Wadribie",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        415
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/006/high.png"
     },
     {
@@ -23092,7 +23104,9 @@
       "nummer": "007",
       "name": "Honweisel",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        416
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/007/high.png"
     },
     {
@@ -23101,7 +23115,9 @@
       "nummer": "008",
       "name": "Shaymin",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        492
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/008/high.png"
     },
     {
@@ -23110,7 +23126,9 @@
       "nummer": "009",
       "name": "Viridium",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        640
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/009/high.png"
     },
     {
@@ -23119,7 +23137,9 @@
       "nummer": "010",
       "name": "Reißlaus",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        767
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/010/high.png"
     },
     {
@@ -23128,7 +23148,9 @@
       "nummer": "011",
       "name": "Mega-Tectass-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        768
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/011/high.png"
     },
     {
@@ -23137,7 +23159,9 @@
       "nummer": "012",
       "name": "Felori",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        906
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/012/high.png"
     },
     {
@@ -23146,7 +23170,9 @@
       "nummer": "013",
       "name": "Feliospa",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        907
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/013/high.png"
     },
     {
@@ -23155,7 +23181,9 @@
       "nummer": "014",
       "name": "Maskagato-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        908
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/014/high.png"
     },
     {
@@ -23164,7 +23192,9 @@
       "nummer": "015",
       "name": "Olini",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        928
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/015/high.png"
     },
     {
@@ -23173,7 +23203,9 @@
       "nummer": "016",
       "name": "Olivinio",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        929
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/016/high.png"
     },
     {
@@ -23182,7 +23214,9 @@
       "nummer": "017",
       "name": "Olithena",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        930
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/017/high.png"
     },
     {
@@ -23191,7 +23225,9 @@
       "nummer": "018",
       "name": "Fukano",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        58
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/018/high.png"
     },
     {
@@ -23200,7 +23236,9 @@
       "nummer": "019",
       "name": "Arkani",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        59
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/019/high.png"
     },
     {
@@ -23209,7 +23247,9 @@
       "nummer": "020",
       "name": "Magmar",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        126
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/020/high.png"
     },
     {
@@ -23218,7 +23258,9 @@
       "nummer": "021",
       "name": "Magbrant",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        467
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/021/high.png"
     },
     {
@@ -23227,7 +23269,9 @@
       "nummer": "022",
       "name": "Qurtel",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        324
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/022/high.png"
     },
     {
@@ -23236,7 +23280,9 @@
       "nummer": "023",
       "name": "Hitze-Rotom-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        479
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/023/high.png"
     },
     {
@@ -23245,7 +23291,9 @@
       "nummer": "024",
       "name": "Furnifraß",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        631
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/024/high.png"
     },
     {
@@ -23254,7 +23302,9 @@
       "nummer": "025",
       "name": "Mantax",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        226
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/025/high.png"
     },
     {
@@ -23263,7 +23313,9 @@
       "nummer": "026",
       "name": "Kyogre",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        382
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/026/high.png"
     },
     {
@@ -23272,7 +23324,9 @@
       "nummer": "027",
       "name": "Quabbel",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        592
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/027/high.png"
     },
     {
@@ -23281,7 +23335,9 @@
       "nummer": "028",
       "name": "Apoquallyp",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        593
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/028/high.png"
     },
     {
@@ -23290,7 +23346,9 @@
       "nummer": "029",
       "name": "Lusardin-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        746
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/029/high.png"
     },
     {
@@ -23299,7 +23357,9 @@
       "nummer": "030",
       "name": "Elektek",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        125
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/030/high.png"
     },
     {
@@ -23308,7 +23368,9 @@
       "nummer": "031",
       "name": "Elevoltek",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        466
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/031/high.png"
     },
     {
@@ -23317,7 +23379,9 @@
       "nummer": "032",
       "name": "Blitza",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        135
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/032/high.png"
     },
     {
@@ -23326,7 +23390,9 @@
       "nummer": "033",
       "name": "Raikou-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        243
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/033/high.png"
     },
     {
@@ -23335,7 +23401,9 @@
       "nummer": "034",
       "name": "Rotom",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        479
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/034/high.png"
     },
     {
@@ -23344,7 +23412,9 @@
       "nummer": "035",
       "name": "Voltolos",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        642
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/035/high.png"
     },
     {
@@ -23353,7 +23423,9 @@
       "nummer": "036",
       "name": "Britzigel",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        871
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/036/high.png"
     },
     {
@@ -23362,7 +23434,9 @@
       "nummer": "037",
       "name": "Pamo",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        921
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/037/high.png"
     },
     {
@@ -23371,7 +23445,9 @@
       "nummer": "038",
       "name": "Pamamo",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        922
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/038/high.png"
     },
     {
@@ -23380,7 +23456,9 @@
       "nummer": "039",
       "name": "Pamomamo",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        923
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/039/high.png"
     },
     {
@@ -23389,7 +23467,9 @@
       "nummer": "040",
       "name": "Voltrel",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        940
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/040/high.png"
     },
     {
@@ -23398,7 +23478,9 @@
       "nummer": "041",
       "name": "Voltrean",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        941
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/041/high.png"
     },
     {
@@ -23407,7 +23489,9 @@
       "nummer": "042",
       "name": "Miraidon",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        1008
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/042/high.png"
     },
     {
@@ -23416,7 +23500,9 @@
       "nummer": "043",
       "name": "Traumato",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        96
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/043/high.png"
     },
     {
@@ -23425,7 +23511,9 @@
       "nummer": "044",
       "name": "Hypno",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        97
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/044/high.png"
     },
     {
@@ -23434,7 +23522,9 @@
       "nummer": "045",
       "name": "Giratina",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        487
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/045/high.png"
     },
     {
@@ -23443,7 +23533,9 @@
       "nummer": "046",
       "name": "Golbit",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        622
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/046/high.png"
     },
     {
@@ -23452,7 +23544,9 @@
       "nummer": "047",
       "name": "Mega-Golgantes-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        623
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/047/high.png"
     },
     {
@@ -23461,7 +23555,9 @@
       "nummer": "048",
       "name": "Cupidos",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        905
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/048/high.png"
     },
     {
@@ -23470,7 +23566,9 @@
       "nummer": "049",
       "name": "Sandan",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        27
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/049/high.png"
     },
     {
@@ -23479,7 +23577,9 @@
       "nummer": "050",
       "name": "Sandamer",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        28
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/050/high.png"
     },
     {
@@ -23488,7 +23588,9 @@
       "nummer": "051",
       "name": "Onix",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        95
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/051/high.png"
     },
     {
@@ -23497,7 +23599,9 @@
       "nummer": "052",
       "name": "Stahlos",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        208
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/052/high.png"
     },
     {
@@ -23506,7 +23610,9 @@
       "nummer": "053",
       "name": "Groudon",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        383
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/053/high.png"
     },
     {
@@ -23515,7 +23621,9 @@
       "nummer": "054",
       "name": "Demeteros",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        645
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/054/high.png"
     },
     {
@@ -23524,7 +23632,9 @@
       "nummer": "055",
       "name": "Nidoran♀",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        29
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/055/high.png"
     },
     {
@@ -23533,7 +23643,9 @@
       "nummer": "056",
       "name": "Nidorina",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        30
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/056/high.png"
     },
     {
@@ -23542,7 +23654,9 @@
       "nummer": "057",
       "name": "Nidoqueen",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        31
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/057/high.png"
     },
     {
@@ -23551,7 +23665,9 @@
       "nummer": "058",
       "name": "Webarak",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        167
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/058/high.png"
     },
     {
@@ -23560,7 +23676,9 @@
       "nummer": "059",
       "name": "Ariados",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        168
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/059/high.png"
     },
     {
@@ -23569,7 +23687,9 @@
       "nummer": "060",
       "name": "Zobiris",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        302
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/060/high.png"
     },
     {
@@ -23578,7 +23698,9 @@
       "nummer": "061",
       "name": "Kanivanha",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        318
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/061/high.png"
     },
     {
@@ -23587,7 +23709,9 @@
       "nummer": "062",
       "name": "Tohaido",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        319
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/062/high.png"
     },
     {
@@ -23596,7 +23720,9 @@
       "nummer": "063",
       "name": "Darkrai",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        491
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/063/high.png"
     },
     {
@@ -23605,7 +23731,9 @@
       "nummer": "064",
       "name": "Felilou",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        509
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/064/high.png"
     },
     {
@@ -23614,7 +23742,9 @@
       "nummer": "065",
       "name": "Kleoparda",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        510
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/065/high.png"
     },
     {
@@ -23623,7 +23753,9 @@
       "nummer": "066",
       "name": "Zorua",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        570
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/066/high.png"
     },
     {
@@ -23632,7 +23764,9 @@
       "nummer": "067",
       "name": "Zoroark-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        571
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/067/high.png"
     },
     {
@@ -23641,7 +23775,9 @@
       "nummer": "068",
       "name": "Iscalar",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        686
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/068/high.png"
     },
     {
@@ -23650,7 +23786,9 @@
       "nummer": "069",
       "name": "Mega-Calamanero-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        687
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/069/high.png"
     },
     {
@@ -23659,7 +23797,9 @@
       "nummer": "070",
       "name": "Morpeko",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        877
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/070/high.png"
     },
     {
@@ -23668,7 +23808,9 @@
       "nummer": "071",
       "name": "Zarude",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        893
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/071/high.png"
     },
     {
@@ -23677,7 +23819,9 @@
       "nummer": "072",
       "name": "Shardrago",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        621
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/072/high.png"
     },
     {
@@ -23686,7 +23830,9 @@
       "nummer": "073",
       "name": "Miniras",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        782
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/073/high.png"
     },
     {
@@ -23695,7 +23841,9 @@
       "nummer": "074",
       "name": "Mediras",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        783
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/074/high.png"
     },
     {
@@ -23704,7 +23852,9 @@
       "nummer": "075",
       "name": "Grandiras",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        784
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/075/high.png"
     },
     {
@@ -23713,7 +23863,9 @@
       "nummer": "076",
       "name": "Mopex",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        967
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/076/high.png"
     },
     {
@@ -23722,7 +23874,9 @@
       "nummer": "077",
       "name": "Tauros",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        128
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/077/high.png"
     },
     {
@@ -23731,7 +23885,9 @@
       "nummer": "078",
       "name": "Evoli",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        133
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/078/high.png"
     },
     {
@@ -23740,7 +23896,9 @@
       "nummer": "079",
       "name": "Botogel",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        225
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/079/high.png"
     },
     {
@@ -23749,7 +23907,9 @@
       "nummer": "080",
       "name": "Azurill",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        298
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/080/high.png"
     },
     {
@@ -23758,7 +23918,9 @@
       "nummer": "081",
       "name": "Wablu",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        333
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/081/high.png"
     },
     {
@@ -23767,7 +23929,9 @@
       "nummer": "082",
       "name": "Altaria",
       "seltenheitDe": "selten",
-      "dexIds": [],
+      "dexIds": [
+        334
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/082/high.png"
     },
     {
@@ -23776,7 +23940,9 @@
       "nummer": "083",
       "name": "Kecleon",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        352
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/083/high.png"
     },
     {
@@ -23785,7 +23951,9 @@
       "nummer": "084",
       "name": "Mega-Rayquaza-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        384
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/084/high.png"
     },
     {
@@ -23794,7 +23962,9 @@
       "nummer": "085",
       "name": "Boreos",
       "seltenheitDe": "nicht so häufig",
-      "dexIds": [],
+      "dexIds": [
+        641
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/085/high.png"
     },
     {
@@ -23803,7 +23973,9 @@
       "nummer": "086",
       "name": "Dartiri",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        661
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/086/high.png"
     },
     {
@@ -23812,7 +23984,9 @@
       "nummer": "087",
       "name": "Dartignis",
       "seltenheitDe": "häufig",
-      "dexIds": [],
+      "dexIds": [
+        662
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/087/high.png"
     },
     {
@@ -23821,7 +23995,9 @@
       "nummer": "088",
       "name": "Fiaro-ex",
       "seltenheitDe": "doppelselten",
-      "dexIds": [],
+      "dexIds": [
+        663
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/088/high.png"
     },
     {
@@ -23965,7 +24141,9 @@
       "nummer": "104",
       "name": "Maskeregen",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        284
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/104/high.png"
     },
     {
@@ -23974,7 +24152,9 @@
       "nummer": "105",
       "name": "Felori",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        906
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/105/high.png"
     },
     {
@@ -23983,7 +24163,9 @@
       "nummer": "106",
       "name": "Fukano",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        58
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/106/high.png"
     },
     {
@@ -23992,7 +24174,9 @@
       "nummer": "107",
       "name": "Magbrant",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        467
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/107/high.png"
     },
     {
@@ -24001,7 +24185,9 @@
       "nummer": "108",
       "name": "Elevoltek",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        466
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/108/high.png"
     },
     {
@@ -24010,7 +24196,9 @@
       "nummer": "109",
       "name": "Britzigel",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        871
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/109/high.png"
     },
     {
@@ -24019,7 +24207,9 @@
       "nummer": "110",
       "name": "Cupidos",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        905
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/110/high.png"
     },
     {
@@ -24028,7 +24218,9 @@
       "nummer": "111",
       "name": "Groudon",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        383
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/111/high.png"
     },
     {
@@ -24037,7 +24229,9 @@
       "nummer": "112",
       "name": "Zorua",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        570
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/112/high.png"
     },
     {
@@ -24046,7 +24240,9 @@
       "nummer": "113",
       "name": "Iscalar",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        686
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/113/high.png"
     },
     {
@@ -24055,7 +24251,9 @@
       "nummer": "114",
       "name": "Evoli",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        133
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/114/high.png"
     },
     {
@@ -24064,7 +24262,9 @@
       "nummer": "115",
       "name": "Azurill",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        298
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/115/high.png"
     },
     {
@@ -24073,7 +24273,9 @@
       "nummer": "116",
       "name": "Altaria",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        334
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/116/high.png"
     },
     {
@@ -24082,7 +24284,9 @@
       "nummer": "117",
       "name": "Kecleon",
       "seltenheitDe": "selten, Illustration",
-      "dexIds": [],
+      "dexIds": [
+        352
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/117/high.png"
     },
     {
@@ -24091,7 +24295,9 @@
       "nummer": "118",
       "name": "Mega-Tectass-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        768
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/118/high.png"
     },
     {
@@ -24100,7 +24306,9 @@
       "nummer": "119",
       "name": "Hitze-Rotom-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        479
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/119/high.png"
     },
     {
@@ -24109,7 +24317,9 @@
       "nummer": "120",
       "name": "Lusardin-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        746
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/120/high.png"
     },
     {
@@ -24118,7 +24328,9 @@
       "nummer": "121",
       "name": "Raikou-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        243
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/121/high.png"
     },
     {
@@ -24127,7 +24339,9 @@
       "nummer": "122",
       "name": "Mega-Golgantes-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        623
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/122/high.png"
     },
     {
@@ -24136,7 +24350,9 @@
       "nummer": "123",
       "name": "Mega-Calamanero-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        687
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/123/high.png"
     },
     {
@@ -24145,7 +24361,9 @@
       "nummer": "124",
       "name": "Fiaro-ex",
       "seltenheitDe": "ultraselten",
-      "dexIds": [],
+      "dexIds": [
+        663
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/124/high.png"
     },
     {
@@ -24244,7 +24462,9 @@
       "nummer": "135",
       "name": "Mega-Tectass-ex",
       "seltenheitDe": "selten, besondere Illustration",
-      "dexIds": [],
+      "dexIds": [
+        768
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/135/high.png"
     },
     {
@@ -24253,7 +24473,9 @@
       "nummer": "136",
       "name": "Raikou-ex",
       "seltenheitDe": "selten, besondere Illustration",
-      "dexIds": [],
+      "dexIds": [
+        243
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/136/high.png"
     },
     {
@@ -24262,7 +24484,9 @@
       "nummer": "137",
       "name": "Mega-Golgantes-ex",
       "seltenheitDe": "selten, besondere Illustration",
-      "dexIds": [],
+      "dexIds": [
+        623
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/137/high.png"
     },
     {
@@ -24271,7 +24495,9 @@
       "nummer": "138",
       "name": "Mega-Rayquaza-ex",
       "seltenheitDe": "selten, besondere Illustration",
-      "dexIds": [],
+      "dexIds": [
+        384
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/138/high.png"
     },
     {
@@ -24298,7 +24524,9 @@
       "nummer": "141",
       "name": "Mega-Rayquaza-ex",
       "seltenheitDe": "hyperselten, Mega",
-      "dexIds": [],
+      "dexIds": [
+        384
+      ],
       "bild": "https://assets.tcgdex.net/de/me/me06/141/high.png"
     },
     {

@@ -9,7 +9,7 @@
  *
  * Nutzung:
  *   node scripts/build-cards.mjs                 # alle Editionen aus sets.json
- *   node scripts/build-cards.mjs --edition=POR   # nur eine Edition (Test)
+ *   node scripts/build-cards.mjs --edition=POR   # nur eine Edition aktualisieren, Rest bleibt
  *   node scripts/build-cards.mjs --fresh         # API-Cache unter scripts/.cache/ ignorieren
  *
  * Pro Edition:
@@ -18,6 +18,8 @@
  *   3. Je Karte die Details holen (Seltenheit, Kategorie, National-Dex-Nummer).
  *   4. dexIds nur fuer Karten der Kategorie "Pokémon" - Trainer-/Energie-Karten
  *      koennen im Namen wie ein Pokemon klingen ("Relaxo-Puppe" ist eine Item-Karte).
+ *      Fehlt die Nummer bei TCGdex, wird sie aus dem deutschen Kartennamen
+ *      abgeleitet (static/data/pokedex.json); TCGdex-Angaben haben Vorrang.
  *
  * Seltenheits-Text -> kanonische deutsche Bezeichnung: ueber das Feld "tcgdex"
  * in static/data/rarities.json. Unbekannte Werte werden gemeldet.
@@ -27,6 +29,7 @@
 
 import { readFile } from 'node:fs/promises';
 import TCGdex from '@tcgdex/sdk';
+import { createDexNamen } from './lib/dex-namen.mjs';
 import { createCache, mapLimit, writeJson } from './lib/util.mjs';
 
 const tcgdex = new TCGdex('de');
@@ -34,6 +37,7 @@ const CONCURRENCY = 8;
 
 const SETS_FILE = new URL('./data/sets.json', import.meta.url);
 const RARITIES_FILE = new URL('../static/data/rarities.json', import.meta.url);
+const POKEDEX_FILE = new URL('../static/data/pokedex.json', import.meta.url);
 const EDITIONS_OUT = new URL('../static/data/editions.json', import.meta.url);
 const CARDS_OUT = new URL('../static/data/cards.json', import.meta.url);
 const CACHE_DIR = new URL('./.cache/tcgdex/', import.meta.url);
@@ -51,6 +55,8 @@ async function main() {
   const cached = await createCache(CACHE_DIR, { fresh: FRESH });
   const { serien, editionen: kuerzelListe } = JSON.parse(await readFile(SETS_FILE, 'utf8'));
   const { seltenheiten } = JSON.parse(await readFile(RARITIES_FILE, 'utf8'));
+  const { pokemon } = JSON.parse(await readFile(POKEDEX_FILE, 'utf8'));
+  const dexAusName = createDexNamen(pokemon);
   // "tcgdex" darf ein String oder eine Liste sein: mehrere TCGdex-Seltenheits-
   // Strings koennen auf dieselbe kanonische Bezeichnung zeigen (z. B. buendelt
   // "besonders selten" die V/VMAX/VSTAR/Secret-Grade der Schwert-&-Schild-Serie).
@@ -68,8 +74,8 @@ async function main() {
   const gewuenscht = ONLY ? kuerzelListe.filter((k) => k === ONLY) : kuerzelListe;
   if (ONLY && gewuenscht.length === 0) throw new Error(`Kuerzel nicht in sets.json: ${ONLY}`);
 
-  const editionen = [];
-  const karten = [];
+  let editionen = [];
+  let karten = [];
 
   for (const kuerzel of gewuenscht) {
     const set = setsByKuerzel.get(kuerzel);
@@ -95,6 +101,8 @@ async function main() {
     });
     process.stdout.write('\n');
 
+    let abgeleitet = 0;
+    const ohneDex = [];
     for (const detail of details) {
       if (!detail) continue;
       const nummer = normalisiereNummer(detail.localId);
@@ -105,16 +113,42 @@ async function main() {
           `    ${kuerzel}-${nummer}: unbekannte Seltenheit "${detail.rarity}" - static/data/rarities.json (Feld "tcgdex") ergaenzen.`
         );
       }
+      let dexIds = [];
+      if (detail.category === 'Pokémon') {
+        dexIds = detail.dexId ?? [];
+        if (dexIds.length === 0) {
+          dexIds = dexAusName(detail.name);
+          if (dexIds.length > 0) abgeleitet++;
+          else ohneDex.push(`${kuerzel}-${nummer} ${detail.name}`);
+        }
+      }
       karten.push({
         id: `${kuerzel}-${nummer}`,
         editionKuerzel: kuerzel,
         nummer,
         name: detail.name,
         seltenheitDe,
-        dexIds: detail.category === 'Pokémon' ? (detail.dexId ?? []) : [],
+        dexIds,
         bild
       });
     }
+    if (abgeleitet > 0) {
+      console.log(`    ${kuerzel}: ${abgeleitet} Dex-Nummern aus dem Kartennamen abgeleitet (fehlen bei TCGdex).`);
+    }
+    if (ohneDex.length > 0) {
+      console.warn(`    ${kuerzel}: keine Dex-Nummer gefunden fuer ${ohneDex.join(', ')}`);
+    }
+  }
+
+  if (ONLY) {
+    if (editionen.length === 0) throw new Error(`Keine Daten fuer ${ONLY} - nichts geschrieben.`);
+    // Nur diese Edition ersetzen, alle anderen aus den bestehenden Dateien uebernehmen.
+    const alteEditionen = JSON.parse(await readFile(EDITIONS_OUT, 'utf8')).editionen;
+    const alteKarten = JSON.parse(await readFile(CARDS_OUT, 'utf8')).karten;
+    editionen = [...alteEditionen.filter((e) => e.kuerzel !== ONLY), ...editionen].sort(
+      (a, b) => kuerzelListe.indexOf(a.kuerzel) - kuerzelListe.indexOf(b.kuerzel)
+    );
+    karten = [...alteKarten.filter((k) => k.editionKuerzel !== ONLY), ...karten];
   }
 
   karten.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
